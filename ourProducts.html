@@ -1,28 +1,32 @@
 <!doctype html>
+<!--
+  Product catalogue of Curiosities Magazine: 18 sample cards for men, women
+  and kids, filtered with radio buttons and CSS.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; img-src &#x27;self&#x27; data: https://openweathermap.org; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Our Products | Curiosities Magazine Demo Site</title>
-    <meta name="description" content="Browse the demo product catalogue of Curiosities Magazine, with men and women product cards, prices and category filters built in pure CSS." />
+    <title>CSS Only Product Filter Example | Curiosities Magazine</title>
+    <meta name="description" content="Product catalogue example with 18 cards and a men, women and kids filter that works with radio buttons and CSS, without any JavaScript." />
     <link rel="canonical" href="https://projekt1.dawidolko.pl/ourProducts.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Curiosities Magazine" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Our Products | Curiosities Magazine Demo Site" />
-    <meta property="og:description" content="Browse the demo product catalogue of Curiosities Magazine, with men and women product cards, prices and category filters built in pure CSS." />
+    <meta property="og:title" content="CSS Only Product Filter Example | Curiosities Magazine" />
+    <meta property="og:description" content="Product catalogue example with 18 cards and a men, women and kids filter that works with radio buttons and CSS, without any JavaScript." />
     <meta property="og:url" content="https://projekt1.dawidolko.pl/ourProducts.html" />
-    <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
+    <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og/products.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Curiosities Magazine preview" />
+    <meta property="og:image:alt" content="American football, diamond ring and an old book" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Our Products | Curiosities Magazine Demo Site" />
-    <meta name="twitter:description" content="Browse the demo product catalogue of Curiosities Magazine, with men and women product cards, prices and category filters built in pure CSS." />
-    <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Our Products","item":"https://projekt1.dawidolko.pl/ourProducts.html"}]}</script>
+    <meta name="twitter:title" content="CSS Only Product Filter Example | Curiosities Magazine" />
+    <meta name="twitter:description" content="Product catalogue example with 18 cards and a men, women and kids filter that works with radio buttons and CSS, without any JavaScript." />
+    <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og/products.jpg" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Our products","item":"https://projekt1.dawidolko.pl/ourProducts.html"}]}</script>
 <link rel="icon" type="image/webp" sizes="32x32" href="img/icon.webp" />
     <link rel="preload" href="css/styleOurProduct.css" as="style" />
     <link rel="stylesheet" href="css/styleOurProduct.css" />
@@ -30,6 +34,7 @@
     <link rel="stylesheet" href="css/a11y.css" />
     <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <link rel="stylesheet" href="/css/support.css" />
+    <link rel="stylesheet" href="/css/polish.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/pwa.js" defer></script>
@@ -182,15 +187,12 @@
         <input type="radio" id="kids" name="category" />
         <label for="kids">Kids</label>
 
-        <!--
-          Products for men
-        -->
         <h2 class="visually-hidden">Product catalogue</h2>
         <section class="product_men-main">
           <div class="product_men">
             <img
               src="img/product1.webp"
-              alt="Men photo item1"
+              alt="American football in a glass sphere"
               loading="lazy"
               width="250"
               height="250" />
@@ -202,7 +204,7 @@
           <div class="product_men">
             <img
               src="img/product2.webp"
-              alt="Men photo item2"
+              alt="Brown American football with white laces"
               loading="lazy"
               width="250"
               height="250" />
@@ -214,7 +216,7 @@
           <div class="product_men">
             <img
               src="img/product3.webp"
-              alt="Men photo item3"
+              alt="Smartphone with a silver blue screen"
               loading="lazy"
               width="250"
               height="250" />
@@ -226,7 +228,7 @@
           <div class="product_men">
             <img
               src="img/product4.webp"
-              alt="Men photo item4"
+              alt="Metal pocket device with a round dial"
               loading="lazy"
               width="250"
               height="250" />
@@ -238,7 +240,7 @@
           <div class="product_men">
             <img
               src="img/product5.webp"
-              alt="Men photo item5"
+              alt="Ring with a diamond and a leaf pattern"
               loading="lazy"
               width="250"
               height="250" />
@@ -250,7 +252,7 @@
           <div class="product_men">
             <img
               src="img/product6.webp"
-              alt="Men photo item6"
+              alt="Silver ring with one large diamond"
               loading="lazy"
               width="250"
               height="250" />
@@ -260,14 +262,11 @@
           </div>
         </section>
 
-        <!--
-          Products for women
-        -->
         <section class="product_women-main">
           <div class="product_women">
             <img
               src="img/product7.webp"
-              alt="Women photo item1"
+              alt="Canvas with painted mountains and clouds"
               loading="lazy"
               width="250"
               height="250" />
@@ -279,7 +278,7 @@
           <div class="product_women">
             <img
               src="img/product8.webp"
-              alt="Women photo item2"
+              alt="Round wall panel with dried flowers"
               loading="lazy"
               width="250"
               height="250" />
@@ -291,7 +290,7 @@
           <div class="product_women">
             <img
               src="img/product9.webp"
-              alt="Women photo item3"
+              alt="Small tree with dark leaves in a grey pot"
               loading="lazy"
               width="250"
               height="250" />
@@ -303,7 +302,7 @@
           <div class="product_women">
             <img
               src="img/product10.webp"
-              alt="Women photo item4"
+              alt="Small green tree in a round pot"
               loading="lazy"
               width="250"
               height="250" />
@@ -315,7 +314,7 @@
           <div class="product_women">
             <img
               src="img/product11.webp"
-              alt="Women photo item5"
+              alt="Black book with mountains and fir trees on the cover"
               loading="lazy"
               width="250"
               height="250" />
@@ -327,7 +326,7 @@
           <div class="product_women">
             <img
               src="img/product12.webp"
-              alt="Women photo item6"
+              alt="Old cream book with an ornamental cover"
               loading="lazy"
               width="250"
               height="250" />
@@ -337,14 +336,11 @@
           </div>
         </section>
 
-        <!--
-          Products for kids
-        -->
         <section class="product_kids-main">
           <div class="product_kids">
             <img
               src="img/product4.webp"
-              alt="Kids photo item1"
+              alt="Metal pocket device with a round dial"
               loading="lazy"
               width="250"
               height="250" />
@@ -356,7 +352,7 @@
           <div class="product_kids">
             <img
               src="img/product14.webp"
-              alt="Kids photo item2"
+              alt="Tart covered with strawberries and blueberries"
               loading="lazy"
               width="250"
               height="250" />
@@ -368,7 +364,7 @@
           <div class="product_kids">
             <img
               src="img/product15.webp"
-              alt="Kids photo item3"
+              alt="Round brown leather bag with a metal clasp"
               loading="lazy"
               width="250"
               height="250" />
@@ -380,7 +376,7 @@
           <div class="product_kids">
             <img
               src="img/product16.webp"
-              alt="Kids photo item4"
+              alt="Brown leather handbag with two buckles"
               loading="lazy"
               width="250"
               height="250" />
@@ -392,7 +388,7 @@
           <div class="product_kids">
             <img
               src="img/product8.webp"
-              alt="Kids photo item5"
+              alt="Round wall panel with dried flowers"
               loading="lazy"
               width="250"
               height="250" />
@@ -404,7 +400,7 @@
           <div class="product_kids">
             <img
               src="img/product18.webp"
-              alt="Kids photo item6"
+              alt="Copper coloured bauble with twisted ribs"
               loading="lazy"
               width="250"
               height="250" />
@@ -441,10 +437,10 @@
       <div class="footer">
         <p>
           The rights to the navbar icons belong to
-          <a href="https://www.flaticon.com/" class="footer__link">FLATION</a>
+          <a href="https://www.flaticon.com/" class="footer__link">Flaticon</a>
         </p>
         <p class="footer__text">
-          All rights reserved &copy; 2023 Lorem ipsum |
+          All rights reserved &copy; 2023 Curiosities Magazine |
           <a href="./privacy.html" class="footer__link">Privacy Policy</a>
         </p>
       </div>

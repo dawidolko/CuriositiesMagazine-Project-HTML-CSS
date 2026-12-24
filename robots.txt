@@ -1,5 +1,4 @@
-# Wszystko w tym serwisie jest publiczne — nie ma panelu ani danych, przed
-# którymi trzeba by zamykać indeksowanie.
+# Everything on this site is public, so nothing is closed to crawlers.
 User-agent: *
 Allow: /
 

@@ -5,24 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; img-src &#x27;self&#x27; data: https://openweathermap.org; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Services | Curiosities Magazine Demo Site</title>
-    <meta name="description" content="The services page of Curiosities Magazine lists demo offer cards with short descriptions and links through to the product catalogue." />
+    <title>Services Page Example in HTML and CSS | Curiosities</title>
+    <meta name="description" content="A services page example with six cards for phones, books, gadgets, bags, sport and jewellery, laid out with CSS flexbox and linked to the catalogue." />
     <link rel="canonical" href="https://projekt1.dawidolko.pl/services.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Curiosities Magazine" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Services | Curiosities Magazine Demo Site" />
-    <meta property="og:description" content="The services page of Curiosities Magazine lists demo offer cards with short descriptions and links through to the product catalogue." />
+    <meta property="og:title" content="Services Page Example in HTML and CSS | Curiosities" />
+    <meta property="og:description" content="A services page example with six cards for phones, books, gadgets, bags, sport and jewellery, laid out with CSS flexbox and linked to the catalogue." />
     <meta property="og:url" content="https://projekt1.dawidolko.pl/services.html" />
-    <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
+    <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og/services.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Curiosities Magazine preview" />
+    <meta property="og:image:alt" content="Blue phone, black book and a football in a glass sphere" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Services | Curiosities Magazine Demo Site" />
-    <meta name="twitter:description" content="The services page of Curiosities Magazine lists demo offer cards with short descriptions and links through to the product catalogue." />
-    <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://projekt1.dawidolko.pl/services.html"}]}</script>
+    <meta name="twitter:title" content="Services Page Example in HTML and CSS | Curiosities" />
+    <meta name="twitter:description" content="A services page example with six cards for phones, books, gadgets, bags, sport and jewellery, laid out with CSS flexbox and linked to the catalogue." />
+    <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og/services.jpg" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"What you will find here","item":"https://projekt1.dawidolko.pl/services.html"}]}</script>
 <link rel="icon" type="image/webp" sizes="32x32" href="img/icon.webp" />
     <link rel="preload" href="css/styleServices.css" as="style" />
     <link rel="stylesheet" href="css/styleServices.css" />
@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="css/a11y.css" />
     <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <link rel="stylesheet" href="/css/support.css" />
+    <link rel="stylesheet" href="/css/polish.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/pwa.js" defer></script>
@@ -169,50 +170,43 @@
     </header>
     <main id="main-content" tabindex="-1">
       <section class="section offer" id="services">
-        <h1 class="visually-hidden">Services</h1>
         <div class="offer__container">
-          <h2 class="section__heading offer__text">Oferta</h2>
+          <h1 class="section__heading offer__text">What you will find here</h1>
           <div class="offer__box">
             <div class="offer__item">
               <i class="offer__icon fas fa-dumbbell"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Phones</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                Two smartphones from the catalogue. One has a round button in the middle of its blue body, the other a silver blue screen.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
             <div class="offer__item">
               <i class="offer__icon fas fa-running"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Books</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                A black book with mountains and fir trees on the cover, and an old cream one with an ornamental frame.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
           </div>
 
           <div class="about-us__box">
             <img
               src="img/product20.webp"
-              alt="Lorem ipsum"
+              alt="Blue smartphone with a round button"
               class="about-us__img about-us__img--desktop"
               width="200"
               height="200" />
             <img
               src="img/product11.webp"
-              alt="Lorem ipsum"
+              alt="Black book with mountains and fir trees on the cover"
               class="about-us__img"
               width="200"
               height="200" />
             <img
               src="img/product12.webp"
-              alt="Lorem ipsum"
+              alt="Old cream book with an ornamental cover"
               class="about-us__img"
               width="200"
               height="200" />
@@ -221,43 +215,37 @@
           <div class="offer__box">
             <div class="offer__item">
               <i class="offer__icon fas fa-drumstick-bite"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Pocket devices</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                A flat metal device with a round dial and a small display, and a camera with one large lens.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
             <div class="offer__item">
               <i class="offer__icon fas fa-medkit"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Bags and food</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                A brown handbag with two buckles, a round leather bag, and a tart covered with strawberries and blueberries.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
           </div>
           <div class="about-us__box">
             <img
               src="img/product4.webp"
-              alt="Lorem ipsum"
+              alt="Metal pocket device with a round dial"
               class="about-us__img about-us__img--desktop"
               width="200"
               height="200" />
             <img loading="lazy"
               src="img/product14.webp"
-              alt="Lorem ipsum"
+              alt="Tart covered with strawberries and blueberries"
               class="about-us__img"
               width="200"
               height="200" />
             <img loading="lazy"
               src="img/product16.webp"
-              alt="Lorem ipsum"
+              alt="Brown leather handbag with two buckles"
               class="about-us__img"
               width="200"
               height="200" />
@@ -265,43 +253,37 @@
           <div class="offer__box">
             <div class="offer__item">
               <i class="offer__icon fas fa-swimmer"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Sport</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                An American football with white laces, shown once in a glass sphere and once on its own.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
             <div class="offer__item">
               <i class="offer__icon fas fa-child"></i>
-              <h3 class="offer__title">Lorem ipsum</h3>
+              <h2 class="offer__title">Jewellery and places</h2>
               <p class="offer__description">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-                Suspendisse ac felis mi. Nulla urna risus, malesuada nec blandit
-                at, dictum a est. Integer pulvinar dui elit, vitae vehicula est
-                tempor venenatis.
+                Two diamond rings from the catalogue, next to a white beach picture from the home page slider.
               </p>
-              <a class="buttoner" href="./ourProducts.html">VIEV MORE</a>
+              <a class="buttoner" href="./ourProducts.html">VIEW MORE</a>
             </div>
           </div>
           <div class="about-us__box">
             <img
               src="img/product1.webp"
-              alt="Lorem ipsum"
+              alt="American football in a glass sphere"
               class="about-us__img about-us__img--desktop"
               width="200"
               height="200" />
             <img loading="lazy"
               src="img/product6.webp"
-              alt="Lorem ipsum"
+              alt="Silver ring with one large diamond"
               class="about-us__img"
               width="200"
               height="200" />
             <img loading="lazy"
               src="img/mainPage9.webp"
-              alt="Lorem ipsum"
+              alt="White beach and turquoise water"
               class="about-us__img"
               width="200"
               height="200" />
@@ -335,10 +317,10 @@
       <div class="footer">
         <p>
           The rights to the navbar icons belong to
-          <a href="https://www.flaticon.com/" class="footer__link">FLATION</a>
+          <a href="https://www.flaticon.com/" class="footer__link">Flaticon</a>
         </p>
         <p class="footer__text">
-          All rights reserved &copy; 2023 Lorem ipsum |
+          All rights reserved &copy; 2023 Curiosities Magazine |
           <a href="./privacy.html" class="footer__link">Privacy Policy</a>
         </p>
       </div>
