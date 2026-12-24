@@ -5,24 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; img-src &#x27;self&#x27; data: https://openweathermap.org; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Contact Us | Curiosities Magazine Demo Site</title>
-    <meta name="description" content="The contact page of Curiosities Magazine has a validated form for name, email, date, phone and message, built with HTML and CSS only." />
+    <title>HTML Contact Form Example with Validation | Curiosities</title>
+    <meta name="description" content="Contact form example with name, email, date, phone and message fields, checked by the browser with HTML validation and styled with CSS only." />
     <link rel="canonical" href="https://projekt1.dawidolko.pl/contact.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Curiosities Magazine" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Contact Us | Curiosities Magazine Demo Site" />
-    <meta property="og:description" content="The contact page of Curiosities Magazine has a validated form for name, email, date, phone and message, built with HTML and CSS only." />
+    <meta property="og:title" content="HTML Contact Form Example with Validation | Curiosities" />
+    <meta property="og:description" content="Contact form example with name, email, date, phone and message fields, checked by the browser with HTML validation and styled with CSS only." />
     <meta property="og:url" content="https://projekt1.dawidolko.pl/contact.html" />
     <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Curiosities Magazine preview" />
+    <meta property="og:image:alt" content="Blue lake with a wooden jetty under white clouds" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Contact Us | Curiosities Magazine Demo Site" />
-    <meta name="twitter:description" content="The contact page of Curiosities Magazine has a validated form for name, email, date, phone and message, built with HTML and CSS only." />
+    <meta name="twitter:title" content="HTML Contact Form Example with Validation | Curiosities" />
+    <meta name="twitter:description" content="Contact form example with name, email, date, phone and message fields, checked by the browser with HTML validation and styled with CSS only." />
     <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Contact Us","item":"https://projekt1.dawidolko.pl/contact.html"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Curiosities Magazine","item":"https://projekt1.dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Contact us","item":"https://projekt1.dawidolko.pl/contact.html"}]}</script>
 <link rel="icon" type="image/webp" sizes="32x32" href="img/icon.webp" />
     <link rel="preload" href="css/styleContact.css" as="style" />
     <link rel="stylesheet" href="css/styleContact.css" />
@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="css/a11y.css" />
     <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <link rel="stylesheet" href="/css/support.css" />
+    <link rel="stylesheet" href="/css/polish.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/pwa.js" defer></script>
@@ -175,7 +176,6 @@
           <p>
             <input
               type="text"
-              name="name"
               aria-label="Your name"
               placeholder="Write your name here..."
               title="Please fill out this field."
@@ -184,7 +184,6 @@
           <p>
             <input
               type="email"
-              name="email"
               aria-label="Your email address"
               placeholder="Let us know how to contact you back..."
               title="Please fill out this field."
@@ -193,7 +192,6 @@
           <p>
             <input
               type="date"
-              name="dob"
               aria-label="Date"
               title="Please fill out this field."
               required />
@@ -201,7 +199,6 @@
           <p>
             <input
               type="tel"
-              name="phone"
               aria-label="Phone number"
               placeholder="Your phone number..."
               pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}"
@@ -210,7 +207,6 @@
           </p>
           <p>
             <textarea
-              name="message"
               aria-label="Your message"
               placeholder="What would you like to tell us..."
               title="Please fill out this field."
@@ -226,7 +222,7 @@
       </section>
       <div id="thankyou">
         <div class="thankyou-content">
-          <p>Udało ci się wysłać wiadomość. Miłego dnia!</p>
+          <p>Thank you. This is a sample form, so no message was sent. Have a nice day!</p>
         </div>
       </div>
     </main>
@@ -255,10 +251,10 @@
       <div class="footer">
         <p>
           The rights to the navbar icons belong to
-          <a href="https://www.flaticon.com/" class="footer__link">FLATION</a>
+          <a href="https://www.flaticon.com/" class="footer__link">Flaticon</a>
         </p>
         <p class="footer__text">
-          All rights reserved &copy; 2023 Lorem ipsum |
+          All rights reserved &copy; 2023 Curiosities Magazine |
           <a href="./privacy.html" class="footer__link">Privacy Policy</a>
         </p>
       </div>

@@ -1,4 +1,8 @@
 <!doctype html>
+<!--
+  Home page of Curiosities Magazine: hero, photo rows, sample products,
+  slider, collections, offer band, newsletter form and support footer.
+-->
 <html lang="en">
 
   <head>
@@ -6,24 +10,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; img-src &#x27;self&#x27; data: https://openweathermap.org; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>Curiosities Magazine | Responsive HTML and CSS Demo</title>
-    <meta name="description" content="Curiosities Magazine is a responsive demo site built with semantic HTML and CSS, with a photo section, products, services and a newsletter form." />
+    <title>HTML and CSS Magazine Website Example | Curiosities</title>
+    <meta name="description" content="Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages." />
     <link rel="canonical" href="https://projekt1.dawidolko.pl/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Curiosities Magazine" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Curiosities Magazine | Responsive HTML and CSS Demo" />
-    <meta property="og:description" content="Curiosities Magazine is a responsive demo site built with semantic HTML and CSS, with a photo section, products, services and a newsletter form." />
+    <meta property="og:title" content="HTML and CSS Magazine Website Example | Curiosities" />
+    <meta property="og:description" content="Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages." />
     <meta property="og:url" content="https://projekt1.dawidolko.pl/" />
     <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Curiosities Magazine preview" />
+    <meta property="og:image:alt" content="Blue lake with a wooden jetty under white clouds" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Curiosities Magazine | Responsive HTML and CSS Demo" />
-    <meta name="twitter:description" content="Curiosities Magazine is a responsive demo site built with semantic HTML and CSS, with a photo section, products, services and a newsletter form." />
+    <meta name="twitter:title" content="HTML and CSS Magazine Website Example | Curiosities" />
+    <meta name="twitter:description" content="Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages." />
     <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Curiosities Magazine","url":"https://projekt1.dawidolko.pl/","description":"Responsive demo site built with semantic HTML and CSS.","inLanguage":"en","author":{"@type":"Person","name":"Dawid Olko","jobTitle":"Fullstack / AI Developer","url":"https://dawidolko.pl/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Curiosities Magazine","url":"https://projekt1.dawidolko.pl/","description":"Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages.","inLanguage":"en","author":{"@type":"Person","name":"Dawid Olko","jobTitle":"Fullstack / AI Developer","url":"https://dawidolko.pl/"}}</script>
 <link rel="icon" type="image/svg+xml" href="img/icon.svg" />
     <link rel="alternate icon" type="image/webp" href="img/icon.webp" />
     <link rel="preload" href="css/styleIndex.css" as="style" />
@@ -33,6 +37,7 @@
     <script src="js/slider.js" defer></script>
     <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <link rel="stylesheet" href="/css/support.css" />
+    <link rel="stylesheet" href="/css/polish.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/pwa.js" defer></script>
@@ -40,24 +45,14 @@
   </head>
 
   <body>
-    <!-- First focusable element: lets a keyboard user skip the navigation. -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
-      <!--
-        Page header section
-      -->
       <div class="loading-top"></div>
-      <!--
-        Top loading bar (if used)
-      -->
       <div class="loading-bottom"></div>
-      <!--
-        Bottom loading bar (if used)
-      -->
       <div id="menu">
         <div class="navbar">
           <a href="./index.html" class="logo"
-            aria-label="CuriositiesMagazine home"
+            aria-label="Curiosities Magazine home"
             ><img
               src="img/logo1transparent.webp"
               alt="Logo"
@@ -66,13 +61,7 @@
               height="100"
           /></a>
           <nav>
-            <!--
-              The navigation menu, made up of a list of links, is located here
-            -->
             <label id="hamburger" for="toggle">☰</label>
-            <!--
-              Hamburger menu button for responsive layouts
-            -->
             <input type="checkbox" id="toggle" aria-label="Toggle navigation menu" />
             <ul class="navbar-links">
               <li>
@@ -149,7 +138,7 @@
                       loading="lazy"
                       width="25"
                       height="25" />
-                    <rt>CONCACT</rt>
+                    <rt>CONTACT</rt>
                   </ruby>
                 </a>
               </li>
@@ -201,61 +190,46 @@
       </div>
 
       <div class="header">
-        <!--
-          Main page header container
-        -->
         <div class="blur-background"></div>
-        <!--
-          Header background
-        -->
-        <!--
-          The rest of the section contains text elements, images and links
-        -->
         <div id="container">
           <div class="circle">
-            <a href="./index.html" aria-label="CuriositiesMagazine — strona główna">
+            <a href="./index.html" aria-label="Curiosities Magazine home">
               <div class="logoTrans"></div>
             </a>
           </div>
         </div>
         <div class="header__title">
-          <p class="header__text">Lorem ipsum dolor sit amet,</p>
-          <p class="header__text--colorized">w consectetur adipiscing elit.</p>
+          <p class="header__text">Pictures worth a second look,</p>
+          <p class="header__text--colorized">from frozen lakes to city streets</p>
           <div class="wrapper">
             <div class="typing-demo">
-              <a href="./services.html" class="header__cta">Lorem ipsum!</a>
+              <a href="./services.html" class="header__cta">See our services</a>
             </div>
           </div>
         </div>
       </div>
     </header>
     <main id="main-content" tabindex="-1">
-      <h1 class="visually-hidden">Curiosities Magazine — a magazine about curiosities</h1>
-      <!--
-        Main page section
-      -->
+      <h1 class="visually-hidden">Curiosities Magazine, a picture magazine about curiosities</h1>
       <section class="photoFirst">
-        <!--
-          First photo set section
-        -->
         <img
           id="photos1"
           src="img/mainPage4.webp"
-          alt="Lorem ipsum 1"
+          alt="Winter lake with snow covered firs at dusk"
           loading="lazy"
           width="300"
           height="300" />
         <img
           id="photos2"
           src="img/mainPage5.webp"
-          alt="Lorem ipsum 2"
+          alt="Autumn forest reflected in a calm lake"
           loading="lazy"
           width="300"
           height="300" />
         <img
           id="photos3"
           src="img/mainPage6.webp"
-          alt="Lorem ipsum 3"
+          alt="Lake framed by orange autumn trees"
           loading="lazy"
           width="300"
           height="300" />
@@ -264,7 +238,7 @@
       <input type="checkbox" id="toggleImages" />
 
       <label for="toggleImages" id="showMoreButton" class="buttonFoto"
-        >LOAD MORE PHOTO</label
+        >LOAD MORE PHOTOS</label
       >
 
       <div class="photoSecond">
@@ -274,28 +248,28 @@
         <img
           class="photosX"
           src="img/mainPage1.webp"
-          alt="Lorem ipsum 4"
+          alt="Green meadow with a stream and wild flowers"
           loading="lazy"
           width="300"
           height="300" />
         <img
           class="photosX"
           src="img/mainPage2.webp"
-          alt="Lorem ipsum 5"
+          alt="Stream running through a flowering meadow"
           loading="lazy"
           width="300"
           height="300" />
         <img
           class="photosX"
           src="img/mainPage3.webp"
-          alt="Lorem ipsum 6"
+          alt="Frozen lake between snowy fir trees"
           loading="lazy"
           width="300"
           height="300" />
       </section>
 
       <label for="toggleImages" id="showLessButton" class="buttonFoto"
-        >LOAD LESS PHOTO</label
+        >SHOW FEWER PHOTOS</label
       >
 
       <h2 class="visually-hidden">Featured products</h2>
@@ -304,13 +278,13 @@
           <div class="product-image">
             <img
               src="img/gallery1.webp"
-              alt="Gallery 1"
+              alt="Twelve views of mountain lakes from morning to sunset"
               loading="lazy"
               width="300"
               height="300" />
           </div>
           <div class="product-content">
-            <h3>LOREM IPSUM</h3>
+            <h3>MOUNTAIN LAKES AT SUNSET</h3>
             <a href="./gallery.html" class="details-button">VIEW DETAILS</a>
           </div>
         </div>
@@ -318,36 +292,34 @@
           <div class="product-image">
             <img
               src="img/gallery2.webp"
-              alt="Gallery 2"
+              alt="Nine turquoise lakes below rocky peaks"
               loading="lazy"
               width="300"
               height="300" />
           </div>
           <div class="product-content">
-            <h3>LOREM IPSUM</h3>
+            <h3>TURQUOISE LAKES</h3>
             <a href="./gallery.html" class="details-button">VIEW DETAILS</a>
           </div>
         </div>
       </div>
 
       <section class="section">
-        <h2 class="section__heading">Lorem ipsum</h2>
+        <h2 class="section__heading">About this magazine</h2>
         <div class="about-us__textbox">
           <p class="about-us__text">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
-            ac felis mi. Nulla urna risus, malesuada nec blandit at, dictum a
-            est. Integer pulvinar dui elit, vitae vehicula est tempor venenatis.
-            Proin pulvinar pulvinar enim, et vestibulum leo. Vivamus placerat,
-            magna non commodo suscipit, sapien lorem finibus dui, nec interdum
-            lectus ante dictum mi.
+            Curiosities Magazine collects pictures of forest lakes, beaches,
+            mountains, old cities and patterns. It is a student project built
+            with HTML and CSS, so the products, prices and offers on these
+            pages are only examples.
           </p>
 
-          <label for="modalCheck" class="button">Lorem ipsum!</label>
+          <label for="modalCheck" class="button">Read a note</label>
           <input type="checkbox" id="modalCheck" style="display: none" />
 
           <div class="modal">
             <div class="modal-content">
-              <p>Tak dobrze trafiłeś! To lorem ipsum!</p>
+              <p>You are in the right place. This note closes by itself.</p>
             </div>
           </div>
         </div>
@@ -355,16 +327,16 @@
         <div class="product-item4">
           <img
             src="img/item1.webp"
-            alt="Item"
+            alt="Abstract blue and green swirl with thin white lines"
             loading="lazy"
             width="1200"
             height="700" />
           <div class="info-box">
-            <h2>Lorem Ipsum</h2>
+            <h2>Abstract swirl</h2>
             <p class="price2">$50.00 <span class="old-price">$200.00</span></p>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, et do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              Blue and green rings with thin white lines that spread to the
+              right like a wave.
             </p>
             <a href="./services.html" class="details-button2">VIEW DETAILS</a>
           </div>
@@ -375,108 +347,108 @@
             <div id="slide-1" class="slide">
               <img
                 src="img/mainPage1.webp"
-                alt="Lorem ipsum 1v2"
+                alt="Green meadow with a stream and wild flowers"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Green meadow</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-2" class="slide">
               <img
                 src="img/mainPage2.webp"
-                alt="Lorem ipsum 2v2"
+                alt="Stream running through a flowering meadow"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Stream in bloom</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-3" class="slide">
               <img
                 src="img/mainPage10.webp"
-                alt="Lorem ipsum 3v2"
+                alt="Tropical bay with turquoise water seen from above"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Turquoise bay</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-4" class="slide">
               <img
                 src="img/mainPage11.webp"
-                alt="Lorem ipsum 4v2"
+                alt="Rolling hills under a red sunset sky"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Hills at sunset</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-5" class="slide">
               <img
                 src="img/mainPage14.webp"
-                alt="Lorem ipsum 5v2"
+                alt="Mountain lake with a clear reflection of the peaks"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Mountain lake</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-6" class="slide">
               <img
                 src="img/mainPage13.webp"
-                alt="Lorem ipsum 6v2"
+                alt="Mountains reflected in a still lake"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Still water</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-7" class="slide">
               <img
                 src="img/mainPage12.webp"
-                alt="Lorem ipsum 7v2"
+                alt="Hills in warm evening light"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Evening hills</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-8" class="slide">
               <img
                 src="img/mainPage8.webp"
-                alt="Lorem ipsum 8v2"
+                alt="Mountain range at sunset"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">Mountain dusk</p>
                 <p class="price">10$</p>
               </div>
             </div>
             <div id="slide-9" class="slide">
               <img
                 src="img/mainPage9.webp"
-                alt="Lorem ipsum 9v2"
+                alt="White beach and turquoise water"
                 loading="lazy"
                 width="260"
                 height="400" />
               <div class="slide-description">
-                <p class="product-name">Lorem Ipsum</p>
+                <p class="product-name">White beach</p>
                 <p class="price">10$</p>
               </div>
             </div>
@@ -580,14 +552,14 @@
         <div class="product-item1">
           <img
             src="img/gallery9.webp"
-            alt="LoremIpsum"
+            alt="Night scenes with ruins, silhouettes and birds"
             loading="lazy"
             width="200"
             height="200" />
           <div class="overlay">
             <div class="text">
-              <h3>Lorem</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+              <h3>Night scenes</h3>
+              <p>Ruins, birds and silhouettes after dark</p>
               <a href="./ourProducts.html" class="details-button-x">VIEW ALL</a>
             </div>
           </div>
@@ -596,41 +568,41 @@
         <div class="product-item1">
           <img
             src="img/gallery12.webp"
-            alt="Loremer"
+            alt="Roses, a portrait in profile, skylines and a rowing boat"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Flowers and cities</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja1"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja2"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja3"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja4"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja5"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -641,41 +613,41 @@
         <div class="product-item1">
           <img
             src="img/gallery11.webp"
-            alt="Loremer2"
+            alt="City parks, forest paths and a red sail at sea"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Parks and paths</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja6"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja7"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja8"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja9"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja10"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -686,41 +658,41 @@
         <div class="product-item1">
           <img
             src="img/gallery10.webp"
-            alt="Loremer3"
+            alt="Classical statues, portraits and sailing ships"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Statues and ships</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja11"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja12"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja13"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja14"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja15"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -733,41 +705,41 @@
         <div class="product-item1">
           <img
             src="img/abootUs4.webp"
-            alt="Loremer4"
+            alt="Drawing of a team sitting at a long table"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Team drawing</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja16"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja17"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja18"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja19"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja20"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -778,41 +750,41 @@
         <div class="product-item1">
           <img
             src="img/abootUs3.webp"
-            alt="Loremer5"
+            alt="Group of people talking around a long wooden table"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Team at work</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja21"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja22"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja23"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja24"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja25"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -823,41 +795,41 @@
         <div class="product-item1">
           <img
             src="img/abootUs2.webp"
-            alt="Loremer6"
+            alt="Smiling team looking at charts on a table"
             loading="lazy"
             width="200"
             height="200" />
-          <h3>Lorem</h3>
+          <h3>Team talk</h3>
           <div class="price-rating">
             <span class="price">30$</span>
             <span class="rating"
               ><img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja26"
+                alt="Sample rating: 4 out of 5 stars"
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja27"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja28"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_zolta.svg"
-                alt="Promocja29"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
               <img
                 src="img/gwiazda_szara.svg"
-                alt="Promocja30"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -868,14 +840,14 @@
         <div class="product-item1">
           <img
             src="img/abootUs1.webp"
-            alt="Loremer7"
+            alt="People planning together around tables in a bright office"
             loading="lazy"
             width="200"
             height="200" />
           <div class="overlay">
             <div class="text">
-              <h3>Lorem</h3>
-              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+              <h3>Office day</h3>
+              <p>People planning around big tables</p>
               <a href="./ourProducts.html" class="details-button-x">VIEW ALL</a>
             </div>
           </div>
@@ -888,7 +860,7 @@
           <div class="collection__shadow">
             <img
               src="img/product1.webp"
-              alt="product 1"
+              alt="American football in a glass sphere"
               class="collection__img"
               loading="lazy"
               width="150"
@@ -901,7 +873,7 @@
           <div class="collection__shadow">
             <img
               src="img/product7.webp"
-              alt="product 2"
+              alt="Canvas with painted mountains and clouds"
               class="collection__img"
               loading="lazy"
               width="150"
@@ -914,7 +886,7 @@
           <div class="collection__shadow">
             <img
               src="img/product3.webp"
-              alt="product 3"
+              alt="Smartphone with a silver blue screen"
               class="collection__img"
               loading="lazy"
               width="150"
@@ -927,17 +899,16 @@
         <div class="offer__body">
           <img
             src="img/logo1transparent.webp"
-            alt="LOGOv2"
+            alt="Curiosities Magazine logo"
             class="offer__img"
             loading="lazy"
             width="300"
             height="300" />
           <div class="offer__content container">
             <p class="offer__heading">SPECIAL OFFER</p>
-            <p class="offer__title">UPTO 70% OFF</p>
+            <p class="offer__title">UP TO 70% OFF</p>
             <p class="offer__text">
-              Upgrade your footwear collection with our 70% off special deal!
-              LOREM IPSUM!
+              A sample offer banner. Nothing on this site is really for sale.
             </p>
             <a href="./ourProducts.html" class="details-button">VIEW ALL</a>
           </div>
@@ -949,44 +920,44 @@
           <div class="service__box">
             <img
               src="img/pay1.webp"
-              alt="pay1"
+              alt="Credit card on a blue background"
               loading="lazy"
               width="150"
               height="150" />
             <div class="service__text">
-              <h4 class="service__title">FREE SHIPING</h4>
-              <p class="service__describe">All Lorem ipsum $150</p>
+              <h4 class="service__title">FREE SHIPPING</h4>
+              <p class="service__describe">Sample orders over $150</p>
             </div>
           </div>
           <div class="service__box">
             <img
               src="img/pay2.webp"
-              alt="pay2"
+              alt="Glowing blue globe with a payment card"
               loading="lazy"
               width="150"
               height="150" />
             <div class="service__text">
               <h4 class="service__title">QUICK PAYMENT</h4>
-              <p class="service__describe">100% Lorem ipsum</p>
+              <p class="service__describe">Sample card form</p>
             </div>
           </div>
           <div class="service__box">
             <img
               src="img/pay1.webp"
-              alt="pay3"
+              alt="Credit card on a blue background"
               loading="lazy"
               width="150"
               height="150" />
             <div class="service__text">
               <h4 class="service__title">FREE RETURNS</h4>
-              <p class="service__describe">Lorem ipsum 30 days</p>
+              <p class="service__describe">Sample terms, 30 days</p>
             </div>
           </div>
         </div>
       </section>
 
       <div class="load-more-container">
-        <a href="./gallery.html" class="load-more-btn">LOAD MORE PRODUCTS</a>
+        <a href="./gallery.html" class="load-more-btn">VIEW THE GALLERY</a>
       </div>
 
       <div class="newsletter-signup-section">
@@ -1008,7 +979,7 @@
             <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe to the newsletter">
               <img
                 src="img/phone.svg"
-                alt="Send"
+                alt=""
                 loading="lazy"
                 width="30"
                 height="30" />
@@ -1044,7 +1015,7 @@
             width="30"
             height="30"
         /></a>
-        <a href="https://www.youtube.com/" class="social__link" aria-label="Youtube" target="_blank" rel="noopener noreferrer"
+        <a href="https://www.youtube.com/" class="social__link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"
           ><img
             src="img/youtube.svg"
             alt="Youtube"
@@ -1064,17 +1035,14 @@
       <div class="footer">
         <p>
           The rights to the navbar icons belong to
-          <a href="https://www.flaticon.com/" class="footer__link">FLATION</a>
+          <a href="https://www.flaticon.com/" class="footer__link">Flaticon</a>
         </p>
         <p class="footer__text">
-          All rights reserved &copy; 2023 Lorem ipsum |
+          All rights reserved &copy; 2023 Curiosities Magazine |
           <a href="./privacy.html" class="footer__link">Privacy Policy</a>
         </p>
       </div>
       <div>
-        <!--
-          Additional information or links
-        -->
         <p>
           <a href="https://jigsaw.w3.org/css-validator/check/referer" target="_blank" rel="noopener noreferrer">Valid CSS</a>
         </p>

@@ -5,23 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; img-src &#x27;self&#x27; data: https://openweathermap.org; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; script-src &#x27;self&#x27;; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <title>First Product Cart | Curiosities Magazine Demo</title>
-    <meta name="description" content="Demo checkout for the first product of Curiosities Magazine with a sample card form. No real order is placed and no payment is taken." />
+    <title>Cart with Pocket Devices | Curiosities Magazine</title>
+    <meta name="description" content="Sample cart for the pocket devices page with a card form. No order is placed and no payment is taken." />
     <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href="https://projekt1.dawidolko.pl/payFirstProduct.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Curiosities Magazine" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="First Product Cart | Curiosities Magazine Demo" />
-    <meta property="og:description" content="Demo checkout for the first product of Curiosities Magazine with a sample card form. No real order is placed and no payment is taken." />
+    <meta property="og:title" content="Cart with Pocket Devices | Curiosities Magazine" />
+    <meta property="og:description" content="Sample cart for the pocket devices page with a card form. No order is placed and no payment is taken." />
     <meta property="og:url" content="https://projekt1.dawidolko.pl/payFirstProduct.html" />
     <meta property="og:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Curiosities Magazine preview" />
+    <meta property="og:image:alt" content="Blue lake with a wooden jetty under white clouds" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="First Product Cart | Curiosities Magazine Demo" />
-    <meta name="twitter:description" content="Demo checkout for the first product of Curiosities Magazine with a sample card form. No real order is placed and no payment is taken." />
+    <meta name="twitter:title" content="Cart with Pocket Devices | Curiosities Magazine" />
+    <meta name="twitter:description" content="Sample cart for the pocket devices page with a card form. No order is placed and no payment is taken." />
     <meta name="twitter:image" content="https://projekt1.dawidolko.pl/img/og-image.jpg" />
 <link rel="icon" type="image/webp" sizes="32x32" href="img/icon.webp" />
     <link rel="preload" href="css/stylePay.css" as="style" />
@@ -30,6 +30,7 @@
     <link rel="stylesheet" href="css/a11y.css" />
     <script src="/a11y/a11y-panel.js" data-accent="#1d4ed8" defer></script>
     <link rel="stylesheet" href="/css/support.css" />
+    <link rel="stylesheet" href="/css/polish.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <script src="/pwa.js" defer></script>
@@ -187,13 +188,14 @@
                 <td>
                   <img width="140" height="140"
                     src="img/pay1.webp"
-                    alt="Product 1"
+                    alt="Credit card on a blue background"
                     style="width: 50px" />
                 </td>
                 <td>Product 1</td>
                 <td>
                   <input
                     type="number"
+                    aria-label="Quantity"
                     value="1"
                     min="1"
                     max="6"
@@ -213,6 +215,7 @@
           <form id="card-form" action="#thankyou">
             <fieldset>
               <legend>Card Details</legend>
+              <p class="demo-note">Sample form. Please do not enter real card details, nothing is sent.</p>
               <div class="infocard">
                 <img loading="lazy" src="img/visa.webp" alt="Visa" width="50" height="50" />
                 <img loading="lazy"
@@ -226,14 +229,13 @@
                 <input
                   type="text"
                   id="cardNumber"
-                  name="cardNumber"
                   pattern="\d{4} \d{4} \d{4} \d{4}"
                   placeholder="0000 0000 0000 0000"
                   required />
               </div>
               <div class="form-group">
                 <label for="expiryMonth">EXPIRY DAY</label>
-                <select id="expiryMonth" name="expiryMonth">
+                <select id="expiryMonth">
                   <option value="1">01</option>
                   <option value="2">02</option>
                   <option value="3">03</option>
@@ -269,7 +271,7 @@
               </div>
               <div class="form-group">
                 <label for="expiryYear">EXPIRY MONTH</label>
-                <select id="expiryYear" name="expiryYear">
+                <select id="expiryYear">
                   <option value="01">January</option>
                   <option value="02">February</option>
                   <option value="03">March</option>
@@ -289,9 +291,8 @@
                 <input
                   type="text"
                   id="cardHolder"
-                  name="cardHolder"
                   pattern="[A-Za-z\s]+"
-                  placeholder="JEAN O IMPUSM"
+                  placeholder="JANE SAMPLE"
                   required />
               </div>
               <div class="form-group">
@@ -303,7 +304,7 @@
       </section>
       <div id="thankyou">
         <div class="thankyou-content">
-          <p>Zamówiłeś produkt. Zajrzyj na email! Miłego dnia!</p>
+          <p>This is a sample shop, so no order was placed. Have a nice day!</p>
         </div>
       </div>
     </main>
@@ -333,10 +334,10 @@
       <div class="footer">
         <p>
           The rights to the navbar icons belong to
-          <a href="https://www.flaticon.com/" class="footer__link">FLATION</a>
+          <a href="https://www.flaticon.com/" class="footer__link">Flaticon</a>
         </p>
         <p class="footer__text">
-          All rights reserved &copy; 2023 Lorem ipsum |
+          All rights reserved &copy; 2023 Curiosities Magazine |
           <a href="./privacy.html" class="footer__link">Privacy Policy</a>
         </p>
       </div>

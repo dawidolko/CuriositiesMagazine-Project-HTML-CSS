@@ -1,20 +1,20 @@
 # Curiosities Magazine
 
-> Curiosities Magazine is a responsive demo site built with semantic HTML and CSS, with a photo section, products, services and a newsletter form.
+> Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages.
 
 ## Pages
 
-- [Curiosities Magazine](https://projekt1.dawidolko.pl/): Curiosities Magazine is a responsive demo site built with semantic HTML and CSS, with a photo section, products, services and a newsletter form.
-- [Our Products](https://projekt1.dawidolko.pl/ourProducts.html): Browse the demo product catalogue of Curiosities Magazine, with men and women product cards, prices and category filters built in pure CSS.
-- [First Product Details](https://projekt1.dawidolko.pl/productFirst.html): Detail page for the first demo product in Curiosities Magazine, with a package list, a schedule table and an add to cart link.
-- [Second Product Details](https://projekt1.dawidolko.pl/productSecond.html): Detail page for the second demo product in Curiosities Magazine, with a package list, a schedule table and an add to cart link.
-- [Third Product Details](https://projekt1.dawidolko.pl/productThird.html): Detail page for the third demo product in Curiosities Magazine, with a package list, a schedule table and an add to cart link.
-- [Photo Gallery](https://projekt1.dawidolko.pl/gallery.html): Photo gallery of the Curiosities Magazine demo site, a responsive image grid built with semantic HTML and CSS and no JavaScript.
-- [Services](https://projekt1.dawidolko.pl/services.html): The services page of Curiosities Magazine lists demo offer cards with short descriptions and links through to the product catalogue.
-- [About Us](https://projekt1.dawidolko.pl/aboutUs.html): Read about the Curiosities Magazine demo project, a responsive multi-page site written as a university HTML and CSS assignment.
-- [Frequently Asked Questions](https://projekt1.dawidolko.pl/faq.html): Frequently asked questions about orders, delivery addresses, warranty, free shipping and tracking on the Curiosities Magazine demo shop.
-- [Contact Us](https://projekt1.dawidolko.pl/contact.html): The contact page of Curiosities Magazine has a validated form for name, email, date, phone and message, built with HTML and CSS only.
-- [Privacy Policy](https://projekt1.dawidolko.pl/privacy.html): Privacy policy page of the Curiosities Magazine demo site, a static sample document that shows the layout of a legal page.
+- [Curiosities Magazine](https://projekt1.dawidolko.pl/): Curiosities Magazine is a responsive magazine website example built with HTML and CSS: lakes, forests and city pictures, a CSS slider and sample shop pages.
+- [Our products](https://projekt1.dawidolko.pl/ourProducts.html): Product catalogue example with 18 cards and a men, women and kids filter that works with radio buttons and CSS, without any JavaScript.
+- [Pocket devices](https://projekt1.dawidolko.pl/productFirst.html): Sample product page with a small metal camera, a pocket device with a dial and a blue phone, with a details table and a demo cart in HTML and CSS.
+- [Home decor](https://projekt1.dawidolko.pl/productSecond.html): Sample product page with a mountain canvas, a dried flower panel and a potted tree, with a details table and a demo cart in HTML and CSS.
+- [Books and a leather bag](https://projekt1.dawidolko.pl/productThird.html): Sample product page with a mountain cover book, an old ornamental book and a round leather bag, with a details table and a demo cart in HTML and CSS.
+- [Gallery](https://projekt1.dawidolko.pl/gallery.html): A responsive photo gallery in CSS Grid with twelve collages of mountain lakes, flowers, cities and statues that turn from grey to colour on hover.
+- [What you will find here](https://projekt1.dawidolko.pl/services.html): A services page example with six cards for phones, books, gadgets, bags, sport and jewellery, laid out with CSS flexbox and linked to the catalogue.
+- [About us](https://projekt1.dawidolko.pl/aboutUs.html): What Curiosities Magazine is: a student website project made with HTML and CSS, with picture collections, sample products and no real shop behind it.
+- [Frequently Asked Questions](https://projekt1.dawidolko.pl/faq.html): An FAQ page example built with the HTML details element: sample questions about orders, delivery, returns and payment that open without scripts.
+- [Contact us](https://projekt1.dawidolko.pl/contact.html): Contact form example with name, email, date, phone and message fields, checked by the browser with HTML validation and styled with CSS only.
+- [Privacy policy](https://projekt1.dawidolko.pl/privacy.html): How the Curiosities Magazine demo site treats your data: no accounts, no analytics, sample forms that send nothing, and settings kept in your browser.
 
 ## Source
 
