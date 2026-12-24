@@ -6,7 +6,7 @@
 
 ### Prowadzący: mgr inż. Marcin Mrukowicz
 
-### Autor:Dawid Olko | nr albumu: 125148 |Kierunek: Informatyka, grupa lab 3
+### Autor:Dawid Olko | Kierunek: Informatyka, grupa lab 3
 
 ## Spis treści
 

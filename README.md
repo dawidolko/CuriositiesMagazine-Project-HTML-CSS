@@ -13,7 +13,7 @@ A responsive magazine and shop template in HTML and CSS alone: sixteen pages, no
 ![W3C](https://img.shields.io/badge/W3C-validated-005A9C?logo=w3c&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**Live:** [projekt1.dawidolko.pl](https://projekt1.dawidolko.pl) · **Polish version:** [README_POLISH.md](README_POLISH.md) · **Author:** Dawid Olko, Computer Science, student ID 125148
+**Live:** [projekt1.dawidolko.pl](https://projekt1.dawidolko.pl) · **Polish version:** [README_POLISH.md](README_POLISH.md) · **Author:** Dawid Olko, Computer Science
 
 <p align="center">
   <img src="docs/readme/demo.webp" alt="Curiosities Magazine: a short scroll through the live site" width="80%">
