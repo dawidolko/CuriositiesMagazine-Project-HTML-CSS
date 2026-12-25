@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+
 ## 5.1 (2026-12-07)
 
 The magazine site becomes an installable app with support links, and gets self-hosted fonts, an accessibility panel and SEO fixes.
